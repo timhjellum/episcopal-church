@@ -16,6 +16,8 @@
       "type": "image/png",
       "sizes": "512x512"
     }
-  ]
-} 
-
+  ],
+  "name": "The Episcopal Church Case Study Portfolio",
+  "short_name": "The Episcopal Church",
+  "description": "A content management platform for the Episcopal Church's quarterly liturgical and educational resources, structured and role-based for clergy and educators."
+}

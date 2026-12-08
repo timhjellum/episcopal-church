@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lucid-pond-kit.codepen.app/sitemap.xml
+Sitemap: https://episcopal-church.netlify.app/sitemap.xml
